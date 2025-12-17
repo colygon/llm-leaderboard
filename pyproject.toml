@@ -8,6 +8,12 @@ readme = "README.md"
 python = "^3.10"
 pandas = "^2.2.2"
 streamlit = "^1.37.1"
+# Optional AI Insights dependencies
+crewai = {version = "^0.86.0", optional = true}
+langchain-openai = {version = "^0.3.0", optional = true}
+
+[tool.poetry.extras]
+ai-insights = ["crewai", "langchain-openai"]
 
 [build-system]
 requires = ["poetry-core"]
